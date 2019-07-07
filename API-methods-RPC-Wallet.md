@@ -126,7 +126,7 @@ getTransactions() method returns information about the transactions in specified
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/INX-MASTER/wiki/getUnconfirmedTransactionHashes()">getUnconfirmedTransactionHashes</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getUnconfirmedTransactionHashes()">getUnconfirmedTransactionHashes</a>
 </td>
 <td>
 getUnconfirmedTransactionHashes() method returns information about the current unconfirmed transaction pool or for a specified addresses.
