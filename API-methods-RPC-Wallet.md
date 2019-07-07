@@ -38,7 +38,7 @@ reset() method allows you to re-sync your wallet.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Save">save</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/save()">save</a>
 </td>
 <td>
 save() method allows you to save your wallet by request.
@@ -46,7 +46,7 @@ save() method allows you to save your wallet by request.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-View-Key">getViewKey</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getViewKey()">getViewKey</a>
 </td>
 <td>
 getViewKey() method returns address view key.
@@ -54,7 +54,7 @@ getViewKey() method returns address view key.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-Spend-Keys">getSpendKeys</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getSpendKeys()">getSpendKeys</a>
 </td>
 <td>
 getSpendKeys() method returns address spend keys.
@@ -62,7 +62,7 @@ getSpendKeys() method returns address spend keys.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-Status">getStatus</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getStatus()">getStatus</a>
 </td>
 <td>
 getStatus() method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash and peer_count.
@@ -70,7 +70,7 @@ getStatus() method returns information about the current RPC Wallet state: block
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-Addresses">getAddresses</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getAddresses()">getAddresses</a>
 </td>
 <td>
 getAddresses() method returns an array of your RPC Wallet's addresses.
@@ -78,7 +78,7 @@ getAddresses() method returns an array of your RPC Wallet's addresses.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Create-Address">createAddress</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/createAddress()">createAddress</a>
 </td>
 <td>
 createAddress() method creates an address.
@@ -86,7 +86,7 @@ createAddress() method creates an address.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Delete-Address">deleteAddress</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/deleteAddress()">deleteAddress</a>
 </td>
 <td>
 deleteAddress() method deletes a specified address.
@@ -94,7 +94,7 @@ deleteAddress() method deletes a specified address.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-Balance">getBalance</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getBalance()">getBalance</a>
 </td>
 <td>
 getBalance() method returns a balance for a specified address. If address is not specified, returns a cumulative balance of all RPC Wallet's addresses.
@@ -102,7 +102,7 @@ getBalance() method returns a balance for a specified address. If address is not
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-Block-Hashes">getBlockHashes</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getBlockHashes()">getBlockHashes</a>
 </td>
 <td>
 getBlockHashes() method returns an array of block hashes for a specified block range.
@@ -110,7 +110,7 @@ getBlockHashes() method returns an array of block hashes for a specified block r
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-Transaction-Hashes">getTransactionHashes</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getTransactionsHashes()">getTransactionHashes</a>
 </td>
 <td>
 getTransactionHashes() method returns an array of block and transaction hashes.
@@ -118,7 +118,7 @@ getTransactionHashes() method returns an array of block and transaction hashes.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-Transactions">getTransactions</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getTransactions()">getTransactions</a>
 </td>
 <td>
 getTransactions() method returns information about the transactions in specified block range or for specified addresses.
@@ -126,7 +126,7 @@ getTransactions() method returns information about the transactions in specified
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-Unconfirmed-Transaction-Hashes">getUnconfirmedTransactionHashes</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getUnconfirmedTransactionsHashes()">getUnconfirmedTransactionHashes</a>
 </td>
 <td>
 getUnconfirmedTransactionHashes() method returns information about the current unconfirmed transaction pool or for a specified addresses.
@@ -134,7 +134,7 @@ getUnconfirmedTransactionHashes() method returns information about the current u
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-Transaction">getTransaction</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getTransactions()">getTransaction</a>
 </td>
 <td>
 getTransaction() method returns information about the specified transaction.
@@ -142,7 +142,7 @@ getTransaction() method returns information about the specified transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Send-Transaction">sendTransaction</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/sendTransactions()">sendTransaction</a>
 </td>
 <td>
 sendTransaction() method creates and sends a transaction.
@@ -150,7 +150,7 @@ sendTransaction() method creates and sends a transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Create-Delayed-Transaction">createDelayedTransaction</a>
+<a class="internal present" href="createDelayedTransactions">createDelayedTransaction</a>
 </td>
 <td>
 createDelayedTransaction() method creates but not sends a transaction.
@@ -158,7 +158,7 @@ createDelayedTransaction() method creates but not sends a transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Get-Delayed-Transaction-Hashes">getDelayedTransactionHashes</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getDeleayedTransactions()">getDelayedTransactionHashes</a>
 </td>
 <td>
 getDelayedTransactionHashes() method returns hashes of delayed transactions.
