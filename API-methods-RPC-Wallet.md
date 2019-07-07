@@ -110,7 +110,7 @@ getBlockHashes() method returns an array of block hashes for a specified block r
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/InziderX/INX-MASTER/wiki/getTransactionsHashes()">getTransactionHashes</a>
+<a class="internal present" href="https://github.com/InziderX/INX-MASTER/wiki/getTransactionHashes()">getTransactionHashes</a>
 </td>
 <td>
 getTransactionHashes() method returns an array of block and transaction hashes.
