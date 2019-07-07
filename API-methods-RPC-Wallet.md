@@ -158,7 +158,7 @@ createDelayedTransaction() method creates but not sends a transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/InziderX/INX-MASTER/wiki/getDelayedTransactions()">getDelayedTransactionHashes</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getDelayedTransactionsHashes()">getDelayedTransactionHashes</a>
 </td>
 <td>
 getDelayedTransactionHashes() method returns hashes of delayed transactions.
