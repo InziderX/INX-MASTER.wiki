@@ -158,7 +158,7 @@ createDelayedTransaction() method creates but not sends a transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/InziderX/INX-MASTER/wiki/getDeleayedTransactions()">getDelayedTransactionHashes</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getDelayedTransactions()">getDelayedTransactionHashes</a>
 </td>
 <td>
 getDelayedTransactionHashes() method returns hashes of delayed transactions.
@@ -166,7 +166,7 @@ getDelayedTransactionHashes() method returns hashes of delayed transactions.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Delete-Delayed-Transaction">deleteDelayedTransaction</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/deleteDelayedTransactions()">deleteDelayedTransaction</a>
 </td>
 <td>
 deleteDelayedTransaction() method deletes a specified delayed transaction.
@@ -174,7 +174,7 @@ deleteDelayedTransaction() method deletes a specified delayed transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Send-Delayed-Transaction">sendDelayedTransaction</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/sendDelayedTransactions()">sendDelayedTransaction</a>
 </td>
 <td>
 sendDelayedTransaction() method sends a specified delayed transaction.
@@ -182,7 +182,7 @@ sendDelayedTransaction() method sends a specified delayed transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Send-Fusion-Transaction">sendFusionTransaction</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/sendFusionTransactions()">sendFusionTransaction</a>
 </td>
 <td>
 sendFusionTransaction() method creates and sends a fusion transaction.
@@ -190,7 +190,7 @@ sendFusionTransaction() method creates and sends a fusion transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Estimate-Fusion">estimateFusion</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/estimateFusion()">estimateFusion</a>
 </td>
 <td>
 estimateFusion() method allows to estimate a number of outputs that can be optimized with fusion transactions.
