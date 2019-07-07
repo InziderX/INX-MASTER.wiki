@@ -142,7 +142,7 @@ getTransaction() method returns information about the specified transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/InziderX/INX-MASTER/wiki/sendTransactions()">sendTransaction</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/sendTransaction()">sendTransaction</a>
 </td>
 <td>
 sendTransaction() method creates and sends a transaction.
