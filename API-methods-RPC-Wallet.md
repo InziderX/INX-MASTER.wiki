@@ -150,7 +150,7 @@ sendTransaction() method creates and sends a transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="createDelayedTransactions">createDelayedTransaction</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/createDelayedTransaction()">createDelayedTransaction</a>
 </td>
 <td>
 createDelayedTransaction() method creates but not sends a transaction.
