@@ -190,3 +190,13 @@ sendFusionTransaction() method creates and sends a fusion transaction.
 </tr>
 <tr>
 <td>
+<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Estimate-Fusion">estimateFusion</a>
+</td>
+<td>
+estimateFusion() method allows to estimate a number of outputs that can be optimized with fusion transactions.
+</td>
+</tr>
+</table>
+        </div>
+
+    </div>
