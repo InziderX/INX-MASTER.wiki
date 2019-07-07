@@ -134,7 +134,7 @@ getUnconfirmedTransactionHashes() method returns information about the current u
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/InziderX/INX-MASTER/wiki/getTransactions()">getTransaction</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/getTransaction()">getTransaction</a>
 </td>
 <td>
 getTransaction() method returns information about the specified transaction.
