@@ -30,7 +30,7 @@ Description
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/rawcoin-project/rawcoin/wiki/RPC-Wallet-%3A-Reset">reset</a>
+<a class="internal present" href="https:/InziderX/INX-MASTER/wiki/reset()">reset</a>
 </td>
 <td>
 reset() method allows you to re-sync your wallet.
@@ -199,4 +199,3 @@ estimateFusion() method allows to estimate a number of outputs that can be optim
 </table>
         </div>
 
-    </div>
