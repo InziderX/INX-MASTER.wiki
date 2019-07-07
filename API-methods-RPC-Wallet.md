@@ -182,7 +182,7 @@ sendDelayedTransaction() method sends a specified delayed transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/InziderX/INX-MASTER/wiki/sendFusionTransactions()">sendFusionTransaction</a>
+<a class="internal present" href="https:/InziderX/INX-MASTER/wiki/sendFusionTransaction()">sendFusionTransaction</a>
 </td>
 <td>
 sendFusionTransaction() method creates and sends a fusion transaction.
