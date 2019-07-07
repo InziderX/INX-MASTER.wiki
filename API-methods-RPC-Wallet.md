@@ -174,7 +174,7 @@ deleteDelayedTransaction() method deletes a specified delayed transaction.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/InziderX/INX-MASTER/wiki/sendDelayedTransactions()">sendDelayedTransaction</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/sendDelayedTransaction()">sendDelayedTransaction</a>
 </td>
 <td>
 sendDelayedTransaction() method sends a specified delayed transaction.
