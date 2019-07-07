@@ -166,7 +166,7 @@ getDelayedTransactionHashes() method returns hashes of delayed transactions.
 </tr>
 <tr>
 <td>
-<a class="internal present" href="/InziderX/INX-MASTER/wiki/deleteDelayedTransactions()">deleteDelayedTransaction</a>
+<a class="internal present" href="/InziderX/INX-MASTER/wiki/deleteDelayedTransaction()">deleteDelayedTransaction</a>
 </td>
 <td>
 deleteDelayedTransaction() method deletes a specified delayed transaction.
